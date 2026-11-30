@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
 
 > Free AI tools that aren't chatbots. Curated, simple, and free to use - one line per entry.
 
@@ -56,6 +56,7 @@ Search volume for "free AI tool for X" is enormous, but most lists are SEO spam.
 | [Gamma](https://gamma.app/) | AI presentations from a prompt |
 | [JournalCompass](https://journalcompass.com/) | Free bilingual search across 43,499 journals with CAS quartile and JCR metrics |
 | [Meboki](https://meboki.com/) | Offline Mac grammar checker with a local model, free hotkey mode and GPL-3.0 source |
+| [CodaOne](https://codaone.ai/) | Free AI text detector, no account needed 
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. The tool must have a real free tier you can use without a card. One entry per tool.
