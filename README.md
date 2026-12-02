@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
 
 > Free AI tools that aren't chatbots. Curated, simple, and free to use - one line per entry.
 
@@ -44,8 +44,10 @@ Search volume for "free AI tool for X" is enormous, but most lists are SEO spam.
 | [NeonClipping](https://github.com/iamajmeena/neonclipping) | Turns long videos into captioned vertical clips with face tracking, free and open source |
 | [Animix Studio](https://animix.studio/pricing) | Turn an idea into an editable video, design or 3D booth, free plan with 50 credits a month |
 | [mellow](https://www.mellowcall.com) | AI voice calls to practise speaking in 8 languages - free plan with 2 calls a week after the first 7 days |
+| [Local Bakery](https://localbakery.co/features) | Free desktop studio to generate, edit and publish AI video, photos and music on your own GPU, with watermarked exports on the free plan |
 
 ## Writing and Study
+
 | Tool | What it does |
 | --- | --- |
 | [Perplexity](https://www.perplexity.ai/) | AI answers with sources, free to use |
