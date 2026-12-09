@@ -59,6 +59,7 @@ Search volume for "free AI tool for X" is enormous, but most lists are SEO spam.
 | [Gamma](https://gamma.app/) | AI presentations from a prompt |
 | [JournalCompass](https://journalcompass.com/) | Free bilingual search across 43,499 journals with CAS quartile and JCR metrics |
 | [Meboki](https://meboki.com/) | Offline Mac grammar checker with a local model, free hotkey mode and GPL-3.0 source |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Turn project notes into an editable brief with a local-first desktop workspace; run the MIT app with a compatible local model without a card |
 | [CodaOne](https://codaone.ai/) | Free AI text detector, no account needed 
 
 ## Contributing
