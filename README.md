@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-33-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
 
 > Free AI tools that aren't chatbots. Curated, simple, and free to use - one line per entry.
 
@@ -46,6 +46,7 @@ Search volume for "free AI tool for X" is enormous, but most lists are SEO spam.
 | [mellow](https://www.mellowcall.com) | AI voice calls to practise speaking in 8 languages - free plan with 2 calls a week after the first 7 days |
 | [Local Bakery](https://localbakery.co/features) | Free desktop studio to generate, edit and publish AI video, photos and music on your own GPU, with watermarked exports on the free plan |
 | [TalkSnip](https://talksnip.com) | Turn podcasts and streams into captioned vertical clips, 5 free clips a month and no card needed |
+| [Ivy by FLORA](https://flora.ai/ivy) | Free Mac creative assistant that works inside Figma, Photoshop, After Effects and Blender, on your own Claude or ChatGPT plan |
 
 ## Writing and Study
 
