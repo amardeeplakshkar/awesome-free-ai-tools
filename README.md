@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-39-orange.svg)]()
 
 > Free AI tools that aren't chatbots. Curated, simple, and free to use - one line per entry.
 
@@ -66,6 +66,7 @@ Search volume for "free AI tool for X" is enormous, but most lists are SEO spam.
 | [CodaOne](https://codaone.ai/) | Free AI text detector, no account needed
 | [Cora by Canva](https://www.canva.com/canva-cora/) | AI creative assistant on Canva Free that builds editable docs, decks and social posts | 
 | [Getflow](https://www.getflow.com/pricing) | Free AI workspace to summarise PDFs, articles and videos and chat with documents, no account or card needed |
+| [Health Vietnam](https://healthvietnam.com/en/tools) | 15-language health knowledge directory, 41 browser-private clinical calculators, 5 Agent Skills, and zero-auth Remote MCP (`https://healthvietnam.com/mcp`), 100% free with no account or API key |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. The tool must have a real free tier you can use without a card. One entry per tool.
