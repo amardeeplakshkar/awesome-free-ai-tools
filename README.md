@@ -53,6 +53,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Clipzula](https://www.clipzula.ai/pricing) | AI clipping and content studio for YouTube, Twitch and Kick links, 10 free credits a month and no card |
 | [OpusClip](https://www.opus.pro/pricing) | Turn long videos into captioned vertical clips - free plan with 60 credits a month and no card needed, clips watermarked |
 | [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free open-source MCP server that turns long videos into branded, captioned vertical shorts |
+| [TinyMusic](https://tinymusic.ai) | AI song generator turns prompts or lyrics into full vocal or instrumental songs - 20 free credits and no card needed |
 
 ## Writing and Study
 
