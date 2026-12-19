@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-47-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-50-orange.svg)]()
 
-> Free AI tools: 47 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 50 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 47 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 50 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images)
@@ -58,6 +58,9 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Marly Studio](https://marly.studio) | Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection, 4 hours a week free with no signup |
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
 | [Google Flow](https://flow.google.com/) | Google's AI filmmaking tool with Veo, free plan with 50 credits a day and no card needed |
+| [Dreamina](https://dreamina.capcut.com) | Generate AI images and videos with Seedream and Seedance models, free daily credits and no card |
+| [Udio](https://www.udio.com/pricing) | Make AI songs from a prompt, free plan with 10 credits a day and no card |
+| [Free AI Mastering](https://freeaimastering.com) | Master songs in the browser with no upload and no account, 2 free downloads a day |
 ## Writing and Study
 
 | Tool | What it does |
