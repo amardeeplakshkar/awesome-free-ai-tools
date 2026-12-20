@@ -67,6 +67,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | --- | --- |
 | [Perplexity](https://www.perplexity.ai/) | AI answers with sources, free to use |
 | [NotebookLM](https://notebooklm.google.com/) | Chat with your own documents, free |
+| [ReMynd](https://remyndai.com/) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support, free plan available |
 | [DeepL](https://www.deepl.com/) | Natural-sounding AI translation |
 | [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) | Free Chrome extension that gives ChatGPT a searchable sidebar with folders, bookmarks and PDF export |
 | [Grammarly](https://www.grammarly.com/) | Grammar, clarity, tone checks everywhere |
