@@ -2,12 +2,12 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-51-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-52-orange.svg)]()
 
-> Free AI tools: 51 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 52 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 51 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 52 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images)
@@ -61,10 +61,12 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Dreamina](https://dreamina.capcut.com) | Generate AI images and videos with Seedream and Seedance models, free daily credits and no card |
 | [Udio](https://www.udio.com/pricing) | Make AI songs from a prompt, free plan with 10 credits a day and no card |
 | [Free AI Mastering](https://freeaimastering.com) | Master songs in the browser with no upload and no account, 2 free downloads a day |
+| [Free Image to Video](https://freeimagetovideo.ai) | Turn a photo into a 4-second video with sound, free account with no daily cap and no watermark, no card needed |
 ## Writing and Study
 
 | Tool | What it does |
 | --- | --- |
+
 | [Perplexity](https://www.perplexity.ai/) | AI answers with sources, free to use |
 | [NotebookLM](https://notebooklm.google.com/) | Chat with your own documents, free |
 | [ReMynd](https://remyndai.com/) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support, free plan available |
