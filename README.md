@@ -10,9 +10,9 @@
 Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 53 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
-- [Images](#images)
-- [Video and Audio](#video-and-audio)
-- [Writing and Study](#writing-and-study)
+- [Images](#images) (10)
+- [Video and Audio](#video-and-audio) (30)
+- [Writing and Study](#writing-and-study) (13)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -54,7 +54,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Clipzula](https://www.clipzula.ai/pricing) | AI clipping and content studio for YouTube, Twitch and Kick links, 10 free credits a month and no card |
 | [OpusClip](https://www.opus.pro/pricing) | Turn long videos into captioned vertical clips - free plan with 60 credits a month and no card needed, clips watermarked |
 | [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free open-source MCP server that turns long videos into branded, captioned vertical shorts |
-| [Synthesia](https://www.synthesia.io/pricing) | Turn scripts into AI avatar presenter videos - free Basic plan with 10 minutes of Studio video and 500 credits a month, no card needed, watermarked | |
+| [Synthesia](https://www.synthesia.io/pricing) | Turn scripts into AI avatar presenter videos - free Basic plan with 10 minutes of Studio video and 500 credits a month, no card needed, watermarked |
 | [Marly Studio](https://marly.studio) | Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection, 4 hours a week free with no signup |
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
 | [Google Flow](https://flow.google.com/) | Google's AI filmmaking tool with Veo, free plan with 50 credits a day and no card needed |
@@ -77,7 +77,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Gamma](https://gamma.app/) | AI presentations from a prompt |
 | [JournalCompass](https://journalcompass.com/) | Free bilingual search across 43,499 journals with CAS quartile and JCR metrics |
 | [Meboki](https://meboki.com/) | Offline Mac grammar checker with a local model, free hotkey mode and GPL-3.0 source |
-| [CodaOne](https://codaone.ai/) | Free AI text detector, no account needed
+| [CodaOne](https://codaone.ai/) | Free AI text detector, no account needed |
 | [Cora by Canva](https://www.canva.com/canva-cora/) | AI creative assistant on Canva Free that builds editable docs, decks and social posts | 
 | [Getflow](https://www.getflow.com/pricing) | Free AI workspace to summarise PDFs, articles and videos and chat with documents, no account or card needed |
 | [Publishr](https://github.com/CancelYourSaas/publishr-mcp) | Free open-source MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify and HubSpot |
