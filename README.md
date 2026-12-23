@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-55-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-58-orange.svg)]()
 
-> Free AI tools: 55 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 58 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 55 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 58 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images) (10)
-- [Video and Audio](#video-and-audio) (32)
+- [Video and Audio](#video-and-audio) (35)
 - [Writing and Study](#writing-and-study) (13)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -65,6 +65,9 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [FreeVidGen](https://freevidgen.com) | Free AI video generator for text to video and image to video, $0 plan with daily login bonus credits, no card, limited starter models |
 | [Canva Dream Lab](https://www.canva.com/dream-lab/) | Generate images, video and audio across 15+ AI models in one studio, free plan included |
 | [masis-dub](https://github.com/masis-ai/masis-dub) | Re-voice a whole video in another language with each actor's own voice, free and open source, runs on your own machine |
+| [PixVerse](https://pixverse.ai/) | AI video generator with the new V7 model, up to 60-second clips with native audio, free plan with 30 credits a day |
+| [Clueso](https://clueso.ai/) | Turn recordings into polished videos and docs with AI, free plan with 10 minutes of video exports a month |
+| [Fish Audio](https://fish.audio/) | Realistic AI voices and voice cloning, free plan with 8,000 credits a month and no card needed |
 ## Writing and Study
 
 | Tool | What it does |
