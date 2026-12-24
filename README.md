@@ -50,6 +50,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [mellow](https://www.mellowcall.com) | AI voice calls to practise speaking in 8 languages - free plan with 2 calls a week after the first 7 days |
 | [Local Bakery](https://localbakery.co/features) | Free desktop studio to generate, edit and publish AI video, photos and music on your own GPU, with watermarked exports on the free plan |
 | [TalkSnip](https://talksnip.com) | Turn podcasts and streams into captioned vertical clips, 5 free clips a month and no card needed |
+| [aiclip](https://clippingaifree.com/) | Free browser-local video clipper (MP4/WebM/MOV to 9:16) using Web Audio RMS peaks and Canvas scene-cut detection (no cloud STT or downloader), zero uploads, no watermark, plus FFmpeg commands for longer files |
 | [Ivy by FLORA](https://flora.ai/ivy) | Free Mac creative assistant that works inside Figma, Photoshop, After Effects and Blender, on your own Claude or ChatGPT plan |
 | [Clipzula](https://www.clipzula.ai/pricing) | AI clipping and content studio for YouTube, Twitch and Kick links, 10 free credits a month and no card |
 | [OpusClip](https://www.opus.pro/pricing) | Turn long videos into captioned vertical clips - free plan with 60 credits a month and no card needed, clips watermarked |
