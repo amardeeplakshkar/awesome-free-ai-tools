@@ -2,15 +2,15 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-68-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-69-orange.svg)]()
 
-> Free AI tools: 68 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 69 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 68 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 69 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
-- [Images](#images) (12)
+- [Images](#images) (13)
 - [Video and Audio](#video-and-audio) (39)
 - [Writing and Study](#writing-and-study) (17)
 - [Related Lists](#related-lists)
@@ -32,6 +32,8 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Tripo AI](https://www.tripo3d.ai/) | Turn text or images into 3D models, free plan with 200 credits a month and no card needed |
 | [Image Canvas](https://github.com/haelo-labs/image-canvas) | Turn photos into layers and reframe shots in 3D in the browser, free and open source, AI edits need your own Gemini key |
 | [cv.cm AI Image Generator](https://cv.cm) | Generate images in your browser with Janus-Pro-1B on your own GPU, no account, no daily limit and no watermark |
+
+| [Aura Effects](https://auraeffects.com/) | Free AI aura wallpaper generator and photo aura editor - 8 free 2K wallpapers, 1 generated image a day, no sign-up |
 ## Video and Audio
 | Tool | What it does |
 | --- | --- |
