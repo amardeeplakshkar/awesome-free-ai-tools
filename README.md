@@ -73,6 +73,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Fish Audio](https://fish.audio/) | Realistic AI voices and voice cloning, free plan with 8,000 credits a month and no card needed |
 | [AudioEditor.cc](https://audioeditor.cc) | Free online audio editor with 108 tools - trim, convert, remove vocals and reduce noise in the browser, no sign-up and no usage cap |
 | [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
+| [Duostem](https://duostem.app/) | Separate songs or videos into vocals, drums, bass and instrumental stems with Demucs, plus in-browser BPM and key detection - 5 free guest minutes a day with no sign-up or card needed |
 ## Writing and Study
 
 | Tool | What it does |
