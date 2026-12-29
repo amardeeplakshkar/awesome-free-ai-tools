@@ -77,7 +77,6 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 
 | Tool | What it does |
 | --- | --- |
-
 | [Perplexity](https://www.perplexity.ai/) | AI answers with sources, free to use |
 | [NotebookLM](https://notebooklm.google.com/) | Chat with your own documents, free |
 | [ReMynd](https://remyndai.com/) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support, free plan available |
@@ -98,16 +97,16 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 
 ## Related Lists
 
-- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
-- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - Free online tools with no account needed
-- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models and tools
-- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - Tools that let coding agents make and edit videos
-- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build and ship code
-- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - Free photos, icons, fonts and illustrations
-- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
-- [awesome-ai-diagram-tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram tools for coding agents
-- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside Discord, Telegram and Slack
-- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - Generative UI tools for AI agents
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 61 permanently free LLM APIs, no credit card required
+- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 186 free online tools with no account needed
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - 28 AI image editing models and tools
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 67 tools that let coding agents make and edit videos
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI coding agents that plan, build and ship code
+- [awesome-free-design-resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 46 free photos, icons, fonts and illustrations
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 94 free developer tools, no credit card required
+- [awesome-ai-diagram-tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - 45 AI diagram tools for coding agents
+- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - 36 AI agents inside Discord, Telegram and Slack
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for AI agents
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. The tool must have a real free tier you can use without a card. One entry per tool.
