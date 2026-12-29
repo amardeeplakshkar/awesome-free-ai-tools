@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-69-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-70-orange.svg)]()
 
-> Free AI tools: 69 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 70 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 69 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 70 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images) (13)
-- [Video and Audio](#video-and-audio) (39)
+- [Video and Audio](#video-and-audio) (40)
 - [Writing and Study](#writing-and-study) (17)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -76,6 +76,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [AudioEditor.cc](https://audioeditor.cc) | Free online audio editor with 108 tools - trim, convert, remove vocals and reduce noise in the browser, no sign-up and no usage cap |
 | [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
 | [Duostem](https://duostem.app/) | Separate songs or videos into vocals, drums, bass and instrumental stems with Demucs, plus in-browser BPM and key detection - 5 free guest minutes a day with no sign-up or card needed |
+| [Free AI Studio](https://freeaistudio.ai) | 78 free browser tools for video, audio, images and PDFs - captions, voiceovers, background removal and upscaling that run on your own GPU, no sign-up, no watermark and no limits |
 ## Writing and Study
 
 | Tool | What it does |
