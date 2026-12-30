@@ -99,7 +99,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Manus](https://manus.im/) | General AI agent that researches, builds and delivers finished work, free plan with 300 credits a day |
 | [Sofia](https://www.sofia-post.com/en) | Write captions from photos and schedule four posts per network each month for free |
 | [Narrata](https://kernel-hunter.github.io/narrata/) | Read PDFs, EPUBs and web pages aloud in the browser with word highlighting, free and open source, no account |
-| [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-amardeep-ai&utm_medium=github&utm_campaign=staila) | Asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name your brand, free with a work email |
+| [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) | Asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name your brand, free with a work email |
 
 ## Related Lists
 
