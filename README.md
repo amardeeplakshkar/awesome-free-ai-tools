@@ -82,6 +82,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | Tool | What it does |
 | --- | --- |
 | [Perplexity](https://www.perplexity.ai/) | AI answers with sources, free to use |
+| [Altworthy MCP](https://altworthy.com/agents) | Compare alternatives to Big Tech apps in an AI assistant and check ownership against dated sources |
 | [NotebookLM](https://notebooklm.google.com/) | Chat with your own documents, free |
 | [ReMynd](https://remyndai.com/) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support, free plan available |
 | [DeepL](https://www.deepl.com/) | Natural-sounding AI translation |
