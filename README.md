@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-75-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-77-orange.svg)]()
 
-> Free AI tools: 75 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 77 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 75 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 77 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
-- [Images](#images) (15)
-- [Video and Audio](#video-and-audio) (41)
+- [Images](#images) (16)
+- [Video and Audio](#video-and-audio) (42)
 - [Writing and Study](#writing-and-study) (19)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -36,6 +36,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Aura Effects](https://auraeffects.com/) | Free AI aura wallpaper generator and photo aura editor - 8 free 2K wallpapers, 1 generated image a day, no sign-up |
 | [ImageToImg](https://imagetoimg.app) | Restyle a photo, swap backgrounds or merge up to 16 images with text prompts across 47 models, Free Model unlimited with no sign-up and no daily cap |
 | [Remove Person from Photo](https://removepersonfromphoto.com/) | Brush over a person and Nano Banana 3 rebuilds the background, 2 free 1K edits a day with no sign-up and no watermark |
+| [Dezgo](https://dezgo.com) | Free AI image generator with no account, no card and no watermark - 512x512 images on Flux and Stable Diffusion models, rate limits and ads on the free version |
 ## Video and Audio
 | Tool | What it does |
 | --- | --- |
@@ -80,6 +81,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Duostem](https://duostem.app/) | Separate songs or videos into vocals, drums, bass and instrumental stems with Demucs, plus in-browser BPM and key detection - 5 free guest minutes a day with no sign-up or card needed |
 | [Free AI Studio](https://freeaistudio.ai) | 78 free browser tools for video, audio, images and PDFs - captions, voiceovers, background removal and upscaling that run on your own GPU, no sign-up, no watermark and no limits |
 | [FireVoice](https://github.com/fabwaseem/firevoice) | Free open-source desktop voice studio - text to speech, voice cloning, dubbing, transcription and dictation that run on your own computer, MIT licensed |
+| [Unsloth Creative Studio](https://unsloth.ai/creative) | Free open-source desktop app for Mac, Windows and Linux that makes images, video with sound, speech, music and voice cloning on your own computer, no subscription and no per-image charge |
 ## Writing and Study
 
 | Tool | What it does |
