@@ -35,7 +35,8 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 
 | [Aura Effects](https://auraeffects.com/) | Free AI aura wallpaper generator and photo aura editor - 8 free 2K wallpapers, 1 generated image a day, no sign-up |
 | [ImageToImg](https://imagetoimg.app) | Restyle a photo, swap backgrounds or merge up to 16 images with text prompts across 47 models, Free Model unlimited with no sign-up and no daily cap |
-| [Remove Person from Photo](https://removepersonfromphoto.com/) | Brush over a person and Nano Banana 3 rebuilds the background, 2 free 1K edits a day with no sign-up and no watermark |
+| [Remove Person from Photo](https://removepersonfromphoto.com/) | Brush over a person and Nano Banana 3 rebuilds the background, 2 free 1K edits a day  with no sign-up and no watermark 
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI image generation, no sign-up needed 
 ## Video and Audio
 | Tool | What it does |
 | --- | --- |
