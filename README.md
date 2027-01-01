@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-77-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-80-orange.svg)]()
 
-> Free AI tools: 77 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 80 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 77 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 80 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
 - [Images](#images) (16)
-- [Video and Audio](#video-and-audio) (42)
-- [Writing and Study](#writing-and-study) (19)
+- [Video and Audio](#video-and-audio) (44)
+- [Writing and Study](#writing-and-study) (20)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -82,6 +82,8 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Free AI Studio](https://freeaistudio.ai) | 78 free browser tools for video, audio, images and PDFs - captions, voiceovers, background removal and upscaling that run on your own GPU, no sign-up, no watermark and no limits |
 | [FireVoice](https://github.com/fabwaseem/firevoice) | Free open-source desktop voice studio - text to speech, voice cloning, dubbing, transcription and dictation that run on your own computer, MIT licensed |
 | [Unsloth Creative Studio](https://unsloth.ai/creative) | Free open-source desktop app for Mac, Windows and Linux that makes images, video with sound, speech, music and voice cloning on your own computer, no subscription and no per-image charge |
+| [Fliki](https://fliki.ai) | Turn scripts, blog posts or slides into narrated videos with 300 AI voices in 80+ languages, free plan with 3 credits a month and no card needed |
+| [Rime](https://www.rime.ai) | Real-time voice models for calls and voice agents - Prism speech-to-speech, Mist v3 and Coda v2 text-to-speech, free plan with $50 of usage a month and no card needed |
 ## Writing and Study
 
 | Tool | What it does |
@@ -106,6 +108,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Narrata](https://kernel-hunter.github.io/narrata/) | Read PDFs, EPUBs and web pages aloud in the browser with word highlighting, free and open source, no account |
 | [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) | Asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name your brand, free with a work email |
 | [BotsTest AI Lab](https://ai.botstest.com/) | Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks |
+| [Cue](https://heycue.io) | Desktop voice agent for Mac and Windows - voice dictation, screen-aware AI tasks and bot-free meeting notes, free plan with 200 AI credits a day and no card needed |
 
 ## Related Lists
 
