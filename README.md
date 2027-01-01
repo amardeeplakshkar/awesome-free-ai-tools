@@ -107,6 +107,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Sofia](https://www.sofia-post.com/en) | Write captions from photos and schedule four posts per network each month for free |
 | [Narrata](https://kernel-hunter.github.io/narrata/) | Read PDFs, EPUBs and web pages aloud in the browser with word highlighting, free and open source, no account |
 | [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) | Asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name your brand, free with a work email |
+| [BotsTest AI Lab](https://ai.botstest.com/) | Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks |
 | [Cue](https://heycue.io) | Desktop voice agent for Mac and Windows - voice dictation, screen-aware AI tasks and bot-free meeting notes, free plan with 200 AI credits a day and no card needed |
 
 ## Related Lists
