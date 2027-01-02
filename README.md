@@ -109,6 +109,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) | Asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name your brand, free with a work email |
 | [BotsTest AI Lab](https://ai.botstest.com/) | Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks |
 | [Cue](https://heycue.io) | Desktop voice agent for Mac and Windows - voice dictation, screen-aware AI tasks and bot-free meeting notes, free plan with 200 AI credits a day and no card needed |
+| [DSH Explore](https://dshapp.ai/templates?lang=en#sun-pillar) | Study how ice crystals reflect sunlight with a browser simulation and a matching AI prompt. Free to explore and copy, no sign-in or card required. |
 
 ## Related Lists
 
